@@ -1,0 +1,6 @@
+torch>=2.3
+transformers==4.51.3
+numpy>=1.24
+math-verify==0.8.0
+safetensors>=0.4
+pytest>=8
